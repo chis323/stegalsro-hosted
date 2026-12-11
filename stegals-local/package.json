@@ -2,7 +2,7 @@
   "name": "stegals",
   "version": "1.0.0",
   "private": true,
-  "scripts": { "start": "node --env-file-if-exists=.env server.js" },
+  "scripts": { "start": "node preview.cjs" },
   "engines": { "node": ">=22.13" },
   "dependencies": {
     "nodemailer": "^10.6.3",

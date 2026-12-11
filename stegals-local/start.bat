@@ -7,14 +7,6 @@ if errorlevel 1 (
   pause
   exit /b
 )
-if not exist "node_modules\stripe" (
-  echo Installing payment and email packages...
-  call npm install
-  if errorlevel 1 (
-    pause
-    exit /b 1
-  )
-)
 echo Starting Stegals... keep this window open while the shop is running.
 start "" cmd /c "timeout /t 2 >nul & start http://localhost:3000"
 call npm start
